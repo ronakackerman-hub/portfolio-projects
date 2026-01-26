@@ -18,8 +18,8 @@ The goal of this project is to demonstrate practical SQL skills used in real dat
 ---
 
 ## Dataset
-- COVID-19 deaths dataset year (2020-2021)
-- COVID-19 vaccinations dataset  (2020_2021)
+- COVID-19 deaths dataset year (2020-2021 april)
+- COVID-19 vaccinations dataset  (2020-2021 april)
 
 Publicly available COVID-19 data.
 source : ourworldindata.org
